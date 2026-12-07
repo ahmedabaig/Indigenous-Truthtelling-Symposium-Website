@@ -18,7 +18,7 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         from: "message@contact.indigenoustruthtelling.net",
-        to: 'johwuy@gmail.com',
+        to: 'snassar07@gmail.com',
         subject: subject,
         html: `<p>From: ${name} (${email}):<br/> ${message}</>`
       })
